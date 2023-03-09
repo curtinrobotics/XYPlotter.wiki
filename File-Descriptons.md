@@ -18,7 +18,7 @@ Not currently implemented.
 ## Setup
 Language: Python3
 Changes variables/flags used later in the program.
-Interface with GUI and LCD.
+Interfaces with GUI and LCD.
 
 ## IO
 Language: Python3

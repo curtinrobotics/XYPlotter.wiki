@@ -41,13 +41,13 @@ Simulation of plotting points using the python turtle library
 Should be similar to Robot Plot 
 
 ## Robot Plot
-Language: C++
+Language: C++11
 Plots points using the plotter from an Arduino.
 Controls stepper motors, limit switches and LED output to the user. 
 Not currently implemented.
 
 ## PiRobot Plot
-Language: C++11
+Language: Python3
 Plots points using the plotter from a Raspberry Pi.
 Controls stepper motors, limit switches. 
 Should be similar to Robot Plot 

@@ -81,5 +81,7 @@ Contains old program (from 2022 Sem2) to be copied into the new format.
 Not to be changed.
 
 # File Data Flow
-Main controls the flow of data
+Main controls the flow of data.  
+Greyed-out files have not been implemented.  
+  
 ![XyCodeFlow drawio](https://user-images.githubusercontent.com/88832908/224072427-60cbb6d0-730c-4989-a77d-6f0f0f663f89.png)

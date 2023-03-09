@@ -1,22 +1,72 @@
-# File Functions
-## GUI Input
-Language: Python3
-GUI to handle user inputs and setup using Tkinter
+# Functions Files
+Files that contains functions to do things
 
-## LCD Input
+## Main
 Language: Python3
+Call to start the program.
+Calls other functions to run program
 
+## GUI
+Language: Python3
+GUI to handle user inputs and setup using Tkinter.
+
+## LCD
+Language: Python3
+GUI on LCD screen to handle user inputs and setup using LCD screen with buttons.
+Not currently implemented.
 
 ## Setup
+Language: Python3
+Changes variables/flags used later in the program
+Interface with GUI and LCD.
 
 ## IO
+Language: Python3
+Inputs from SVG file
+Outputs of error/warning/debug messages
+Inerfaces with GUI and LCD for messages
 
 ## Shape Creation
+Language: Python3
+Extracts shape parameters from SVG text
+and fills shape objects from Shape Class
 
 ## Point Creation
+Language: Python3
+Creates a list of points from shapes created in Shape Creation
 
 ## Turtle Plot
+Language: Python
+Simulation of plotting points using the python turtle library
+Should be similar to Robot Plot 
 
 ## Robot Plot
+Language: C++
+Plots points using the plotter from an Arduino.
+Controls stepper motors, limit switches and LED output to the user. 
+Not currently implemented.
 
 ## PiRobot Plot
+Language: C++11
+Plots points using the plotter from a Raspberry Pi.
+Controls stepper motors, limit switches. 
+Should be similar to Robot Plot 
+Not currently implemented.
+
+# Definition Files
+Files that define classes and global variables
+
+## Shape Class
+Language: Python3
+Shape classes for SVG (rectangle, circle, line)
+
+## Constants
+Language: Python3
+Contains globals constants/flags.
+Can be changed with Setup functions
+
+# Other Files
+
+## SVG Files
+Language: SVG
+Directory containing SVGs to test with.

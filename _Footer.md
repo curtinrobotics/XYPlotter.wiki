@@ -1,10 +1,10 @@
 # Functions Files
-Files that contains functions to do things
+Files that contain functions to do things.
 
 ## Main
 Language: Python3
 Call to start the program.
-Calls other functions to run program
+Calls other functions to run program.
 
 ## GUI
 Language: Python3
@@ -17,28 +17,28 @@ Not currently implemented.
 
 ## Setup
 Language: Python3
-Changes variables/flags used later in the program
+Changes variables/flags used later in the program.
 Interface with GUI and LCD.
 
 ## IO
 Language: Python3
-Inputs from SVG file
-Outputs of error/warning/debug messages
-Inerfaces with GUI and LCD for messages
+Inputs from SVG file.
+Outputs of error/warning/debug messages.
+Inerfaces with GUI and LCD for messages.
 
 ## Shape Creation
 Language: Python3
-Extracts shape parameters from SVG text
-and fills shape objects from Shape Class
+Extracts shape parameters from SVG text.
+and fills shape objects from Shape Class.
 
 ## Point Creation
 Language: Python3
-Creates a list of points from shapes created in Shape Creation
+Creates a list of points from shapes created in Shape Creation.
 
 ## Turtle Plot
 Language: Python
-Simulation of plotting points using the python turtle library
-Should be similar to Robot Plot 
+Simulation of plotting points using the python turtle library.
+Should be similar to Robot Plot.
 
 ## Robot Plot
 Language: C++11
@@ -50,11 +50,11 @@ Not currently implemented.
 Language: Python3
 Plots points using the plotter from a Raspberry Pi.
 Controls stepper motors, limit switches. 
-Should be similar to Robot Plot 
+Should be similar to Robot Plot.
 Not currently implemented.
 
 # Definition Files
-Files that define classes and global variables
+Files that define classes and global variables.
 
 ## Shape Class
 Language: Python3
@@ -63,10 +63,15 @@ Shape classes for SVG (rectangle, circle, line)
 ## Constants
 Language: Python3
 Contains globals constants/flags.
-Can be changed with Setup functions
+Can be changed with Setup functions.
 
-# Other Files
+# Folders
+Folders containing similar files.
 
 ## SVG Files
 Language: SVG
-Directory containing SVGs to test with.
+Contains SVGs to test with.
+
+## Old code
+Language: Python3/C++11
+Contains old program to be copied into the new format.

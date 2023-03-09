@@ -78,4 +78,5 @@ Contains SVGs to test with.
 
 ## Old code
 Language: Python3/C++11
-Contains old program to be copied into the new format.
+Contains old program (from 2022 Sem2) to be copied into the new format.
+Not to be changed.

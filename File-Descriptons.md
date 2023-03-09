@@ -28,8 +28,7 @@ Interfaces with GUI and LCD for messages.
 
 ## Shape Creation
 Language: Python3  
-Extracts shape parameters from SVG text.  
-and fills shape objects from Shape Class.
+Extracts shape parameters from SVG file and fills shape objects from Shape.
 
 ## Point Creation
 Language: Python3  

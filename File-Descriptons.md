@@ -4,7 +4,7 @@ Files that contain functions to do things.
 ## Main
 Language: Python3  
 Call to start the program.  
-Calls other functions to run program.
+Calls other functions to run the program.
 
 ## GUI
 Language: Python3  
@@ -48,7 +48,7 @@ Not currently implemented.
 ## PiRobot Plot
 Language: Python3  
 Plots points using the plotter from a Raspberry Pi.  
-Controls stepper motors, limit switches.  
+Controls stepper motors and limit switches.  
 Should be similar to Robot Plot.  
 Not currently implemented.
 
@@ -79,3 +79,7 @@ Contains SVGs to test with.
 Language: Python3/C++11  
 Contains old program (from 2022 Sem2) to be copied into the new format.  
 Not to be changed.
+
+# File Data Flow
+Main controls the flow of data
+![XyCodeFlow drawio](https://user-images.githubusercontent.com/88832908/224072427-60cbb6d0-730c-4989-a77d-6f0f0f663f89.png)

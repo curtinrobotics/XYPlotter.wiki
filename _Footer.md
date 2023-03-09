@@ -24,7 +24,7 @@ Interface with GUI and LCD.
 Language: Python3
 Inputs from SVG file.
 Outputs of error/warning/debug messages.
-Inerfaces with GUI and LCD for messages.
+Interfaces with GUI and LCD for messages.
 
 ## Shape Creation
 Language: Python3
@@ -56,9 +56,13 @@ Not currently implemented.
 # Definition Files
 Files that define classes and global variables.
 
-## Shape Class
+## Shape
 Language: Python3
 Shape classes for SVG (rectangle, circle, line)
+
+## Log
+Language: Python3
+Class to log error/warning/error messagessssssssssssssssssssssssssssssssss
 
 ## Constants
 Language: Python3

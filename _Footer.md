@@ -62,7 +62,7 @@ Shape classes for SVG (rectangle, circle, line)
 
 ## Log
 Language: Python3
-Class to log error/warning/error messagessssssssssssssssssssssssssssssssss
+Class to log error/warning/error messages
 
 ## Constants
 Language: Python3

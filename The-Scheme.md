@@ -1,11 +1,13 @@
 # Current Plan
 
-## Goal
-To goal is to get a program to convert an SVG file that the plotter can understand
-and have a functioning plotter.
+## Plotter
+Have a working plotter with a pen being able to draw pictures.
 
 ## GUI
-Add a GUI for easy interaction for the user
+Add a GUI for easy interaction for the user.
+
+## Code
+Reformat the code to allow for easier integration with new ideas.
 
 # Future Ideas
 

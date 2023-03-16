@@ -1,4 +1,5 @@
 # Current Plan
+What are we currently working on.
 
 ## Plotter
 Have a working plotter with a pen being able to draw pictures.
@@ -10,6 +11,7 @@ Add a GUI for easy interaction for the user.
 Reformat the code to allow for easier integration with new ideas.
 
 # Future Ideas
+Ideas for how the project can grow.
 
 ## Proper g-code
 Currently it just uses a custom point-to-point plotting system.  
